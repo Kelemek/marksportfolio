@@ -6,6 +6,14 @@ export default defineConfig({
   plugins: [react()],
   test: {
     environment: 'happy-dom',
+    environmentOptions: {
+      happyDOM: {
+        settings: {
+          enableCSSFileLoading: true,
+          enableIframePageLoading: true,
+        },
+      },
+    },
     globals: true,
     setupFiles: ['./vitest.setup.ts'],
     coverage: {
