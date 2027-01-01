@@ -11,7 +11,7 @@ The repo's quickstart is `npm run dev` on port 3000. Verification does not use t
 
 ## Launch
 
-From the repo root, with Node **22** or newer (`.nvmrc` and `portfolio-next/package.json` engines):
+From the repo root, with Node **24** (`.nvmrc` and `portfolio-next/package.json` engines):
 
 ```bash
 export MARKSPORTFOLIO_VERIFY_RUN_ID="${MARKSPORTFOLIO_VERIFY_RUN_ID:-}"
